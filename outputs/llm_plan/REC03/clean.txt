@@ -1,0 +1,29 @@
+Input query:
+Where would you recommend eating near 4333 Brooklyn Ave NE, Seattle? It needs to be open right now and offer takeout.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Here are nearby options listed as **open now** with takeout, in the returned relevance order:
+
+- [Itadakimasu](http://www.itadakimasu-restaurant.com/) — 4743 Brooklyn Ave NE; **0.40 km** away, rated **4.3** (367 reviews).
+- [Lee’s Kitchen Noodle & Rice U Dub](https://www.leeskitchenudub.com/) — 4106 Brooklyn Ave NE; **0.42 km**, rated **4.5** (409 reviews).
+- [Cedars in University District](https://cedarsseattle.com/) — 4759 Brooklyn Ave NE; **0.44 km**, rated **4.4** (2,125 reviews).
+- **Korean Tofu House** — 4142 Brooklyn Ave NE; **0.28 km**, rated **4.4** (1,923 reviews).
+- **Shake & Stack Burgers** — 4106 Brooklyn Ave NE; **0.40 km**, rated **4.7** (357 reviews).
+- [Samir’s Mediterranean Grill](https://samirsmediterranean.com/) — 1316 NE 43rd St; **0.12 km**, rated **4.5** (197 reviews).
+- [Mê Kitchen](https://me-kitchen.com/) — 4213 University Way NE; **0.23 km**, rated **4.7** (20 reviews).
+
+Distances are straight-line, not walking routes. The supplied data marks these as open now, but the listed hours contain date inconsistencies, so please confirm before heading out. Cuisine/menu details weren’t supplied for every listing.

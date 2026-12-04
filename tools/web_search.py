@@ -1,6 +1,8 @@
 import os
 from openai import OpenAI
 
+from metrics import call_model
+
 
 SEARCH_INSTRUCTIONS = """
 Search the web for information relevant to the query.
@@ -21,7 +23,7 @@ def web_search(query: str) -> str:
         raise ValueError("LLM_API_KEY and LLM_MODEL_ID must be configured.")
 
     with OpenAI(api_key=api_key, timeout=60.0, max_retries=0) as client:
-        response = client.responses.create(
+        response = call_model(client.responses.create,
             model=model,
             instructions=SEARCH_INSTRUCTIONS,
             input=query.strip(),

@@ -1,0 +1,24 @@
+Input query:
+I'm looking for restaurant recommendations near 4333 Brooklyn Ave NE, Seattle. Only include places with at least 500 reviews and a rating of 4.3 or above.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Two nearby restaurants meet both criteria, in relevance order:
+
+- **Korean Tofu House** — 4.4★ from 1,923 reviews; 4142 Brooklyn Ave NE, about **0.28 km** away.
+- **Cedars in University District** — 4.4★ from 2,125 reviews; 4759 Brooklyn Ave NE, about **0.44 km** away.
+
+Distances are straight-line, not walking or driving distances.

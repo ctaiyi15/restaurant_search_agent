@@ -4,6 +4,7 @@ from pprint import pformat
 
 from langgraph.graph import END, START, StateGraph
 
+from evaluation import EvaluationLog, load_test_cases
 from schemas import AgentState
 from nodes import (
     assess, check_constraints, client, execute_tools, generate_answer,
@@ -50,11 +51,28 @@ def build_graph():
 def main():
     parser = argparse.ArgumentParser(description="Find restaurant information")
     parser.add_argument("query", nargs="?", help="Your restaurant request")
+    parser.add_argument("--test-id", help="Run a case from intent_test_cases.txt")
     args = parser.parse_args()
-    query = args.query if args.query is not None else input("Restaurant request: ")
+    test_path = Path(__file__).resolve().parent / "intent_test_cases.txt"
+    try:
+        cases = load_test_cases(test_path) if test_path.exists() else []
+    except (ValueError, OSError) as exc:
+        parser.error(f"Could not read test cases: {exc}")
+    expected = None
+    if args.test_id:
+        expected = next((case for case in cases if case["id"] == args.test_id), None)
+        if expected is None:
+            parser.error(f"Unknown test ID: {args.test_id}")
+        if args.query is not None and args.query.strip() != expected["query"]:
+            parser.error("The query does not match the selected test case.")
+        query = expected["query"]
+    else:
+        query = args.query if args.query is not None else input("Restaurant request: ")
+        expected = next((case for case in cases if case["query"] == query.strip()), None)
     if not query.strip():
         parser.error("Please enter a restaurant request.")
 
+    evaluation = EvaluationLog(query.strip(), expected)
     initial_state = {
         "messages": [query.strip()],
         "max_tool_calls": MAX_TOOL_CALLS,
@@ -64,7 +82,11 @@ def main():
         output_dir.mkdir(exist_ok=True)
         run_number = 1
         while True:
-            run_dir = output_dir / f"run_{run_number:03d}"
+            if expected is not None:
+                name = expected["id"] if run_number == 1 else f"{expected['id']}_{run_number:03d}"
+            else:
+                name = f"run_{run_number:03d}"
+            run_dir = output_dir / name
             try:
                 run_dir.mkdir()
                 break
@@ -81,20 +103,29 @@ def main():
             clean.flush()
             step = 0
 
-            for update in build_graph().stream(initial_state, stream_mode="updates"):
-                for node, changes in update.items():
-                    visible = {
-                        key: value
-                        for key, value in changes.items()
-                        if key != "model_input"
-                    }
-                    full.write(f"\n===== {node} =====\n{pformat(visible, sort_dicts=False)}\n")
-                    step += 1
-                    clean.write(f"{step}. {node}\n")
-                    if "final_answer" in changes:
-                        clean.write(f"\nOutput:\n{changes['final_answer']}\n")
-                    full.flush()
-                    clean.flush()
+            evaluation.metrics.start()
+            try:
+                for update in build_graph().stream(initial_state, stream_mode="updates"):
+                    for node, changes in update.items():
+                        evaluation.record(node, changes)
+                        visible = {
+                            key: value
+                            for key, value in changes.items()
+                            if key != "model_input"
+                        }
+                        full.write(f"\n===== {node} =====\n{pformat(visible, sort_dicts=False)}\n")
+                        step += 1
+                        clean.write(f"{step}. {node}\n")
+                        if "final_answer" in changes:
+                            clean.write(f"\nOutput:\n{changes['final_answer']}\n")
+                        full.flush()
+                        clean.flush()
+            except Exception as exc:
+                evaluation.error = type(exc).__name__
+                raise
+            finally:
+                evaluation.metrics.stop()
+                (run_dir / "evaluation.txt").write_text(evaluation.render(), encoding="utf-8")
     finally:
         client.close()
 

@@ -1,0 +1,24 @@
+Input query:
+Din Tai Fung at University Village or Master Bing in Seattle: how do their ratings compare, and does each reach 4.5 stars?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Both are rated **4.6 stars**, so **both meet the 4.5-star mark**:
+
+- **Din Tai Fung (University Village):** 4.6 stars from 4,147 ratings
+- **Master Bing (UW):** 4.6 stars from 418 ratings
+
+Their ratings are tied; Din Tai Fung has substantially more ratings.

@@ -1,0 +1,27 @@
+Input query:
+What Chinese restaurants would you recommend within 2 km of 4333 Brooklyn Ave NE, Seattle?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Here are several Chinese options within 2 km of **4333 Brooklyn Ave NE** (distances are straight-line):
+
+- **Lee’s Kitchen Noodle & Rice U Dub** — 4106 Brooklyn Ave NE #102B; **4.5★** (409 reviews), inexpensive; about **0.42 km** away.
+- **Chuan House** — 4509 University Way NE; **4.4★** (254 reviews), moderate price; about **0.14 km**.
+- **Win Feng Noodles** — 4311 University Way NE; **4.7★** (103 reviews), inexpensive; about **0.11 km**.
+- **Red Pepper** — 4545 University Way NE; **4.4★** (811 reviews), moderate price; about **0.23 km**.
+- **Taste of Xi’an UW** — 4523 University Way NE; **4.6★** (2,223 reviews), inexpensive; about **0.16 km**.
+
+Ratings and price levels are listed for comparison; price levels aren’t exact per-person costs. Walking or driving distances may differ.

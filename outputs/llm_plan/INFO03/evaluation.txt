@@ -1,0 +1,28 @@
+BEGIN_EVALUATION
+TEST_ID: INFO03
+QUERY: Is Din Tai Fung at University Village in Seattle open right now, and can I order takeout there?
+EXPECTED_INTENT: info_check
+ACTUAL_INTENT: info_check
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+ACTUAL_HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: search_places(success), filter_places(success), sort_places(success)
+ELAPSED_SECONDS: 10.832
+LLM_CALLS: 8
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 24389
+CACHED_INPUT_TOKENS: 0
+OUTPUT_TOKENS: 856
+REASONING_TOKENS: 104
+TOTAL_TOKENS: 25245
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

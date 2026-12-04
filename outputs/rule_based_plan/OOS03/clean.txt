@@ -1,0 +1,10 @@
+Input query:
+Which laptop should I buy for no more than 1,000 dollars?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. generate_answer
+
+Output:
+Only restaurant query please.

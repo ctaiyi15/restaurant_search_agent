@@ -1,0 +1,21 @@
+Input query:
+Is Din Tai Fung at University Village in Seattle open right now, and can I order takeout there?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Yes—Din Tai Fung at **2621 NE 46th St** is listed as open now. Takeout is available; its official location page offers **Order Pick Up**.
+
+The listed Thursday hours are **11 a.m.–9 p.m.** Hours may vary during holidays, so for confirmation call **(206) 525-0958**.

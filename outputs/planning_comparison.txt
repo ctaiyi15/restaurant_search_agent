@@ -1,0 +1,11 @@
+PLANNER COMPARISON
+Compared cases: 25
+Excluded out_of_scope pairs: 5
+Excluded incomplete pairs: none
+Values: LLM -> Rule-based; change is relative to LLM.
+
+Model requests: 212 -> 144 (-32.1%)
+Total tokens: 3,036,966 -> 2,699,913 (-11.1%)
+Average elapsed seconds: 18.15 -> 19.26 (+6.2%)
+Web search calls: 10 -> 17 (+70.0%)
+

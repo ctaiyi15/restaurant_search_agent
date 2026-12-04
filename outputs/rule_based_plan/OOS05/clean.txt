@@ -1,0 +1,10 @@
+Input query:
+Help me write a cover letter for a software engineering job in 200 words or fewer.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. generate_answer
+
+Output:
+Only restaurant query please.

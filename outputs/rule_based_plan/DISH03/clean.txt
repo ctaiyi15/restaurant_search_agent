@@ -1,0 +1,24 @@
+Input query:
+Where can I pick up tiramisu to take away near 4333 Brooklyn Ave NE, Seattle?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Two nearby options have evidence for both tiramisu and takeout:
+
+- **ROMA RISTORANTE** — 1405 NE 50th St, about **0.47 km** away (straight-line). Its site lists homemade tiramisu, and place data indicates takeout. Call **(206) 845-1804** to confirm it’s available to go. [Website](https://www.romasea.com/)
+- **Sip House** — 5001 Brooklyn Ave NE, about **0.48 km** away. Its online ordering menu lists tiramisu for pickup; check availability before heading over. [Ordering page](https://order.online/store/-1073538?utm_source=openai)
+
+Tiramisu stock and pickup availability weren’t confirmed in real time.

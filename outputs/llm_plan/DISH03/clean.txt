@@ -1,0 +1,26 @@
+Input query:
+Where can I pick up tiramisu to take away near 4333 Brooklyn Ave NE, Seattle?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Nearby options with tiramisu listed and takeout:
+
+- **ROMA Ristorante** — 1405 NE 50th St, about **0.47 km** straight-line. Homemade tiramisu is listed. Its online ordering wasn’t available when checked; call **206-845-1804** to ask about pickup.
+- **Mamma Melina** — 5101 25th Ave NE, about **1.21 km**. Tiramisu listed at **$13**; online takeout ordering was reported available.
+- **Due’ Cucina (Roosevelt)** — 1201 NE 65th St, about **1.66 km**. Tiramisu listed at **$7.90**, with online pickup ordering reported available.
+- **Piatti** — 2695 NE Village Ln, about **1.26 km**. Tiramisu listed at **$11**, with online takeout ordering reported available.
+
+Distances are straight-line, not travel distances. Menu listings and takeout options don’t confirm today’s stock or pickup availability, so check before heading over; prices may change.

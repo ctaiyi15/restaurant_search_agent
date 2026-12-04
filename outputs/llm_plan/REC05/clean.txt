@@ -1,0 +1,26 @@
+Input query:
+Suggest somewhere to eat near 4333 Brooklyn Ave NE, Seattle. Limit the options to inexpensive or moderately priced restaurants.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Here are some nearby options, all listed as inexpensive or moderate:
+
+- **Cedars of Lebanon** — 1319 NE 43rd St; inexpensive, **4.7★** (595 reviews), about **0.14 km** away.
+- **Korean Tofu House** — 4142 Brooklyn Ave NE; inexpensive, **4.4★** (1,923 reviews), about **0.28 km** away.
+- **Carmelo’s Tacos** — 4525 University Way NE; inexpensive, **4.5★** (75 reviews), about **0.17 km** away.
+- **Chuan House** — 4509 University Way NE; moderate, **4.4★** (254 reviews), about **0.14 km** away.
+
+Distances are straight-line, not walking routes. Price categories are general indicators, not exact meal costs.

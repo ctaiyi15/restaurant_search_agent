@@ -1,5 +1,6 @@
 import json
 
+from metrics import call_model
 from schemas import AgentState, Assessment
 from .parse_query import client, model
 
@@ -39,7 +40,7 @@ def assess(state: AgentState) -> AgentState:
             filtered["matched"] or state["parsed_query"].intent in {"comparison", "info_check"}
         ):
             required.append("Run sort_places on the checked candidates.")
-    response = client.responses.parse(
+    response = call_model(client.responses.parse,
         model=model,
         instructions=ASSESS_INSTRUCTIONS,
         input=json.dumps({

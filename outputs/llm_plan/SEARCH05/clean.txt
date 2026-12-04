@@ -1,0 +1,24 @@
+Input query:
+I'm searching for Italian restaurants with outdoor seating near 4333 Brooklyn Ave NE, Seattle.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+**Mamma Melina Ristorante & Pizzeria**  
+5101 25th Ave NE, Seattle — about **1.21 km straight-line** from your address. It has **outdoor seating** and an **Italian** listing. Rated **4.4/5** from 1,263 reviews; price level is **moderate** (not an exact per-person cost).
+
+[Website](http://www.mammamelina.com/) · [Google Maps](https://maps.google.com/?cid=9135512767013217453)
+
+This is the one matching restaurant returned; the results aren’t necessarily exhaustive.

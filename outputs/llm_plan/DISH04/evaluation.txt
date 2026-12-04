@@ -1,0 +1,28 @@
+BEGIN_EVALUATION
+TEST_ID: DISH04
+QUERY: I'm looking for ramen near 4333 Brooklyn Ave NE, Seattle. Which inexpensive restaurants serving it are open now?
+EXPECTED_INTENT: dish_search
+ACTUAL_INTENT: dish_search
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  price_levels: PRICE_LEVEL_INEXPENSIVE
+  open_now: true
+ACTUAL_HARD_CONSTRAINTS:
+  price_levels: PRICE_LEVEL_INEXPENSIVE
+  open_now: true
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: geocode_location(success), search_places(success), web_search(success), filter_places(success), sort_places(success), web_search(success), web_search(success), web_search(success)
+ELAPSED_SECONDS: 62.028
+LLM_CALLS: 14
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 245355
+CACHED_INPUT_TOKENS: 17468
+OUTPUT_TOKENS: 3971
+REASONING_TOKENS: 1373
+TOTAL_TOKENS: 249326
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

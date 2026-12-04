@@ -2,6 +2,7 @@ import os
 from openai import OpenAI
 from dotenv import load_dotenv
 
+from metrics import call_model
 from schemas import AgentState, ParsedQuery
 
 load_dotenv()
@@ -40,7 +41,7 @@ def parse_query(state: AgentState) -> AgentState:
 
     query = messages[-1].strip()
 
-    response = client.responses.parse(
+    response = call_model(client.responses.parse,
         model=model,
         instructions=PARSE_INSTRUCTIONS,
         input=query,

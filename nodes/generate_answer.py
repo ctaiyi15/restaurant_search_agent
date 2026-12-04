@@ -1,5 +1,6 @@
 import json
 
+from metrics import call_model
 from schemas import AgentState
 from .parse_query import client, model
 
@@ -26,7 +27,7 @@ def generate_answer(state: AgentState) -> AgentState:
         return {"final_answer": "\n".join(check.questions or check.issues)
                 or "Please clarify the restaurant request."}
 
-    response = client.responses.create(
+    response = call_model(client.responses.create,
         model=model,
         instructions=GENERATE_INSTRUCTIONS,
         input=json.dumps({

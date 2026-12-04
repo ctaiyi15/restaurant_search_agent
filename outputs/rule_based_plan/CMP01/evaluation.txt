@@ -1,0 +1,26 @@
+BEGIN_EVALUATION
+TEST_ID: CMP01
+QUERY: Compare Din Tai Fung at University Village and Master Bing in Seattle. Which ones meet a minimum rating of 4.5?
+EXPECTED_INTENT: comparison
+ACTUAL_INTENT: comparison
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  min_rating: 4.5
+ACTUAL_HARD_CONSTRAINTS:
+  min_rating: 4.5
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: search_places(success), web_search(success), filter_places(success), sort_places(success)
+ELAPSED_SECONDS: 16.595
+LLM_CALLS: 6
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 51230
+CACHED_INPUT_TOKENS: 4367
+OUTPUT_TOKENS: 962
+REASONING_TOKENS: 308
+TOTAL_TOKENS: 52192
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

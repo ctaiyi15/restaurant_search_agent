@@ -1,0 +1,28 @@
+BEGIN_EVALUATION
+TEST_ID: REC03
+QUERY: Where would you recommend eating near 4333 Brooklyn Ave NE, Seattle? It needs to be open right now and offer takeout.
+EXPECTED_INTENT: recommendation
+ACTUAL_INTENT: recommendation
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+ACTUAL_HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: geocode_location(success), search_places(success), filter_places(success), sort_places(success)
+ELAPSED_SECONDS: 13.832
+LLM_CALLS: 5
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 138601
+CACHED_INPUT_TOKENS: 0
+OUTPUT_TOKENS: 1021
+REASONING_TOKENS: 24
+TOTAL_TOKENS: 139622
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

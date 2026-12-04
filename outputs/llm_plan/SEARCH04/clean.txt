@@ -1,0 +1,32 @@
+Input query:
+List Japanese restaurants no more than 1.5 km from 4333 Brooklyn Ave NE, Seattle, with ratings of 4.2 or above.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Here are the matches, in relevance order. Distances are **straight-line** from 4333 Brooklyn Ave NE—not walking or driving distances.
+
+| Restaurant | Rating | Distance |
+|---|---:|---:|
+| [Itadakimasu](http://www.itadakimasu-restaurant.com/) | 4.3 | 0.40 km |
+| [Mikiya Wagyu Shabu House](https://mikiyaofficial.com/seattle) | 4.8 | 0.11 km |
+| [U:Don Fresh Japanese Noodle Station](https://www.freshudon.com/) | 4.4 | 0.14 km |
+| Nasai Teriyaki | 4.2 | 0.13 km |
+| Toro Sushi Hand Roll Bar | 5.0 | 0.41 km |
+| [Sumo Sushi • Grill • Ramen AYCE - UW](https://www.sumoexpresssushiuniversityway.com/) | 4.5 | 0.54 km |
+| Okonomiyaki Jiban-Ya | 4.2 | 0.85 km |
+| Village Sushi | 4.6 | 0.68 km |
+
+These results aren’t guaranteed to be exhaustive. Yu Sushi & Katsu was excluded (4.0 rating); MINATO was excluded (1.79 km away).

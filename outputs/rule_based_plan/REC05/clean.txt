@@ -1,0 +1,27 @@
+Input query:
+Suggest somewhere to eat near 4333 Brooklyn Ave NE, Seattle. Limit the options to inexpensive or moderately priced restaurants.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Here are several inexpensive or moderately priced options near **4333 Brooklyn Ave NE** (distances are straight-line):
+
+- [**Itadakimasu**](http://www.itadakimasu-restaurant.com/) — inexpensive; **0.40 km** away; rated **4.3/5** (367 reviews).
+- [**Lee’s Kitchen Noodle & Rice U Dub**](https://www.leeskitchenudub.com/) — inexpensive; **0.42 km**; **4.5/5** (409 reviews).
+- **Korean Tofu House** — inexpensive; **0.28 km**; **4.4/5** (1,923 reviews).
+- [**Little Thai Restaurant**](http://littlethaiseattle.com/) — inexpensive; **0.29 km**; **4.3/5** (487 reviews).
+- [**Chuan House**](https://order.mealkeyway.com/merchant/5039734b345a6857316f633431525073654b426a2f773d3d/main) — moderately priced; **0.14 km**; **4.4/5** (254 reviews).
+
+The price labels indicate general price level, not an exact per-person cost.

@@ -1,0 +1,21 @@
+Input query:
+Which restaurants near 4333 Brooklyn Ave NE, Seattle serve pad thai and have a rating of at least 4.5?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+The clearest match is **Amazing Thai Cuisine**, at 5210 Roosevelt Way NE: **4.7/5**, about **0.70 km** away in a straight line. Pad thai is mentioned in reviews, though I couldn’t confirm it on the current menu.
+
+**Little Thai** is also reported to list pad thai, but there’s a listing conflict: web results give it a 4.7 Grubhub rating, while place data identifies the same address as **Saigon Deli**, rated 4.5. **Bai Tong Thai** is another reported lead, but its distance and listing weren’t verified here.

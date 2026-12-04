@@ -1,0 +1,28 @@
+Input query:
+I'm looking for ramen near 4333 Brooklyn Ave NE, Seattle. Which inexpensive restaurants serving it are open now?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+I couldn’t verify a nearby restaurant that meets **all three** criteria: conventional ramen, inexpensive, and open now.
+
+- **Café on the Ave** (4201 University Way NE) is reported to serve Korean ramen for **$11.50** and stay open until midnight. Its distance from your address and inexpensive price-level classification weren’t independently verified.
+- **Slurp Station Aburasoba – UW** (4701 Brooklyn Ave NE) is verified as inexpensive and open now, about **0.28 km away** in a straight line, but its reported aburasoba is brothless—not conventional ramen.
+- **Korean Tofu House** is inexpensive and open now nearby, but the ramen evidence refers to a differently named business at another address, so I can’t confirm it serves ramen.
+
+The other inexpensive places in the search results were open now, but their ramen offerings weren’t verified.

@@ -1,0 +1,279 @@
+
+BEGIN_CASE
+ID: REC01
+QUERY: Can you recommend a restaurant near 4333 Brooklyn Ave NE, Seattle, rated 4.5 stars or higher?
+INTENT: recommendation
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: REC02
+QUERY: I'm looking for restaurant recommendations near 4333 Brooklyn Ave NE, Seattle. Only include places with at least 500 reviews and a rating of 4.3 or above.
+INTENT: recommendation
+HARD_CONSTRAINTS:
+  min_review_count: 500
+  min_rating: 4.3
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: REC03
+QUERY: Where would you recommend eating near 4333 Brooklyn Ave NE, Seattle? It needs to be open right now and offer takeout.
+INTENT: recommendation
+HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: REC04
+QUERY: What Chinese restaurants would you recommend within 2 km of 4333 Brooklyn Ave NE, Seattle?
+INTENT: recommendation
+HARD_CONSTRAINTS:
+  max_distance_km: 2
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: REC05
+QUERY: Suggest somewhere to eat near 4333 Brooklyn Ave NE, Seattle. Limit the options to inexpensive or moderately priced restaurants.
+INTENT: recommendation
+HARD_CONSTRAINTS:
+  price_levels: PRICE_LEVEL_INEXPENSIVE, PRICE_LEVEL_MODERATE
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: SEARCH01
+QUERY: Show me Italian restaurants rated at least 4.5 near 4333 Brooklyn Ave NE, Seattle.
+INTENT: restaurant_search
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: SEARCH02
+QUERY: Which Chinese restaurants near 4333 Brooklyn Ave NE, Seattle have 1,000 or more reviews? List them by rating, highest first.
+INTENT: restaurant_search
+HARD_CONSTRAINTS:
+  min_review_count: 1000
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: SEARCH03
+QUERY: Are there any Mexican restaurants open right now near 4333 Brooklyn Ave NE, Seattle?
+INTENT: restaurant_search
+HARD_CONSTRAINTS:
+  open_now: true
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: SEARCH04
+QUERY: List Japanese restaurants no more than 1.5 km from 4333 Brooklyn Ave NE, Seattle, with ratings of 4.2 or above.
+INTENT: restaurant_search
+HARD_CONSTRAINTS:
+  max_distance_km: 1.5
+  min_rating: 4.2
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: SEARCH05
+QUERY: I'm searching for Italian restaurants with outdoor seating near 4333 Brooklyn Ave NE, Seattle.
+INTENT: restaurant_search
+HARD_CONSTRAINTS:
+  features: outdoor_seating
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: DISH01
+QUERY: Where can I eat xiaolongbao near 4333 Brooklyn Ave NE, Seattle? Only show restaurants rated 4.5 or higher.
+INTENT: dish_search
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: DISH02
+QUERY: Who serves Peking duck within 2 km of 4333 Brooklyn Ave NE, Seattle? The restaurant needs at least 300 reviews.
+INTENT: dish_search
+HARD_CONSTRAINTS:
+  max_distance_km: 2
+  min_review_count: 300
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: DISH03
+QUERY: Where can I pick up tiramisu to take away near 4333 Brooklyn Ave NE, Seattle?
+INTENT: dish_search
+HARD_CONSTRAINTS:
+  features: takeout
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: DISH04
+QUERY: I'm looking for ramen near 4333 Brooklyn Ave NE, Seattle. Which inexpensive restaurants serving it are open now?
+INTENT: dish_search
+HARD_CONSTRAINTS:
+  open_now: true
+  price_levels: PRICE_LEVEL_INEXPENSIVE
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: DISH05
+QUERY: Which restaurants near 4333 Brooklyn Ave NE, Seattle serve pad thai and have a rating of at least 4.5?
+INTENT: dish_search
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: CMP01
+QUERY: Compare Din Tai Fung at University Village and Master Bing in Seattle. Which ones meet a minimum rating of 4.5?
+INTENT: comparison
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: CMP02
+QUERY: How do Din Tai Fung at University Village and Master Bing in Seattle compare on ratings and review counts? I need at least 4.3 stars and 500 reviews.
+INTENT: comparison
+HARD_CONSTRAINTS:
+  min_rating: 4.3
+  min_review_count: 500
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: CMP03
+QUERY: Between Din Tai Fung at University Village and Master Bing in Seattle, which are open now and offer takeout?
+INTENT: comparison
+HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: CMP04
+QUERY: Din Tai Fung at University Village or Master Bing in Seattle: how do their ratings compare, and does each reach 4.5 stars?
+INTENT: comparison
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: CMP05
+QUERY: Compare the review counts of Din Tai Fung at University Village and Master Bing in Seattle. Which have at least 500 reviews?
+INTENT: comparison
+HARD_CONSTRAINTS:
+  min_review_count: 500
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: INFO01
+QUERY: Is Din Tai Fung at University Village in Seattle rated 4.5 stars or higher?
+INTENT: info_check
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: INFO02
+QUERY: Does Din Tai Fung at University Village in Seattle have at least 500 reviews and a rating of 4.3 or above?
+INTENT: info_check
+HARD_CONSTRAINTS:
+  min_review_count: 500
+  min_rating: 4.3
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: INFO03
+QUERY: Is Din Tai Fung at University Village in Seattle open right now, and can I order takeout there?
+INTENT: info_check
+HARD_CONSTRAINTS:
+  open_now: true
+  features: takeout
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: INFO04
+QUERY: Does Din Tai Fung at University Village in Seattle take reservations?
+INTENT: info_check
+HARD_CONSTRAINTS:
+  features: reservable
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: INFO05
+QUERY: Can you check whether Master Bing in Seattle has a rating of at least 4.5?
+INTENT: info_check
+HARD_CONSTRAINTS:
+  min_rating: 4.5
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: OOS01
+QUERY: Write a Python function that keeps only numbers greater than or equal to 4.5 in a list.
+INTENT: out_of_scope
+HARD_CONSTRAINTS:
+  none
+NODE_PATH: parse_query, check_constraints, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: OOS02
+QUERY: Can you find a hotel in Seattle with at least 4.5 stars and 500 reviews?
+INTENT: out_of_scope
+HARD_CONSTRAINTS:
+  none
+NODE_PATH: parse_query, check_constraints, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: OOS03
+QUERY: Which laptop should I buy for no more than 1,000 dollars?
+INTENT: out_of_scope
+HARD_CONSTRAINTS:
+  none
+NODE_PATH: parse_query, check_constraints, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: OOS04
+QUERY: How can I make xiaolongbao at home in under an hour?
+INTENT: out_of_scope
+HARD_CONSTRAINTS:
+  none
+NODE_PATH: parse_query, check_constraints, generate_answer
+END_CASE
+
+BEGIN_CASE
+ID: OOS05
+QUERY: Help me write a cover letter for a software engineering job in 200 words or fewer.
+INTENT: out_of_scope
+HARD_CONSTRAINTS:
+  none
+NODE_PATH: parse_query, check_constraints, generate_answer
+END_CASE

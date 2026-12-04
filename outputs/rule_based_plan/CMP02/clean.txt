@@ -1,0 +1,26 @@
+Input query:
+How do Din Tai Fung at University Village and Master Bing in Seattle compare on ratings and review counts? I need at least 4.3 stars and 500 reviews.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Both meet your **4.3-star minimum**, but only Din Tai Fung meets the **500-review minimum**.
+
+| Restaurant | Rating | Reviews | Meets both? |
+|---|---:|---:|---|
+| Din Tai Fung — University Village | 4.6★ | 4,147 | **Yes** |
+| Master Bing (UW) | 4.6★ | 418 | **No** — 82 reviews short |
+
+Review counts can vary by source snapshot: Din Tai Fung was also reported at 4,070, and Master Bing at roughly 405–418. Either way, the cutoff results are unchanged.

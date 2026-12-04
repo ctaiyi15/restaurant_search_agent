@@ -1,0 +1,26 @@
+BEGIN_EVALUATION
+TEST_ID: DISH05
+QUERY: Which restaurants near 4333 Brooklyn Ave NE, Seattle serve pad thai and have a rating of at least 4.5?
+EXPECTED_INTENT: dish_search
+ACTUAL_INTENT: dish_search
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  min_rating: 4.5
+ACTUAL_HARD_CONSTRAINTS:
+  min_rating: 4.5
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: geocode_location(success), search_places(success), web_search(success), filter_places(success), sort_places(success)
+ELAPSED_SECONDS: 26.324
+LLM_CALLS: 6
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 199816
+CACHED_INPUT_TOKENS: 4367
+OUTPUT_TOKENS: 1895
+REASONING_TOKENS: 435
+TOTAL_TOKENS: 201711
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

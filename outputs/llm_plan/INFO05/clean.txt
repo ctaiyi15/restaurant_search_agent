@@ -1,0 +1,19 @@
+Input query:
+Can you check whether Master Bing in Seattle has a rating of at least 4.5?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Yes. Master Bing (UW) in Seattle is rated **4.6/5**, exceeding your 4.5 threshold, based on **418 user ratings**. It’s at 4537A University Way NE.

@@ -1,0 +1,27 @@
+Input query:
+Where can I eat xiaolongbao near 4333 Brooklyn Ave NE, Seattle? Only show restaurants rated 4.5 or higher.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+Two options match the xiaolongbao search and your 4.5+ rating cutoff:
+
+- **Din Tai Fung** — 2621 NE 46th St; **1.12 km straight-line** away. Rated **4.6** in the place listing; Uber Eats lists it at **4.8** and shows Xiao Long Bao on the menu.
+- **Dough Zone Dumpling House (U-District)** — 4701 24th Ave NE; about **1–1.5 km straight-line** away. Uber Eats rates it **4.9** and lists pork and chicken Xiao Long Bao.
+
+Ratings are from different sources and aren’t directly comparable; menu availability can change.

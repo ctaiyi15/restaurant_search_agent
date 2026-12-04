@@ -1,0 +1,21 @@
+Input query:
+Does Din Tai Fung at University Village in Seattle take reservations?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Yes. Din Tai Fung at University Village (2621 NE 46th St) is listed as reservable. That confirms it accepts reservations, but availability for a particular date or time isn’t verified.
+
+[Restaurant website](https://dtf.com/en/locations/seattle-university-village)

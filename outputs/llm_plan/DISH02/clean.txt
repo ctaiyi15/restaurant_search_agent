@@ -1,0 +1,21 @@
+Input query:
+Who serves Peking duck within 2 km of 4333 Brooklyn Ave NE, Seattle? The restaurant needs at least 300 reviews.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+**Master Bing (UW)** at 4537A University Way NE is the match: about **0.21 km straight-line** from 4333 Brooklyn Ave NE, with **418 reviews**. A menu search lists **Peking Duck Rolls** and **Duck Jianbing**—not a whole-duck meal.
+
+I couldn’t verify whether those dishes are currently available. If you mean a traditional whole Peking duck, I couldn’t verify a qualifying option within 2 km.

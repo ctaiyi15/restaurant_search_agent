@@ -1,0 +1,21 @@
+Input query:
+Which restaurants near 4333 Brooklyn Ave NE, Seattle serve pad thai and have a rating of at least 4.5?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+I found **one possible match, but it isn’t confirmed**: **Little Thai Restaurant**, 4142 Brooklyn Ave NE #105, is reported in a search result to serve Pad Thai, and a nearby listing for that address shows a **4.5** rating, about **0.3 km straight-line** from your address.
+
+There’s a conflicting listing, however: the rating data identifies the same address as **Saigon Deli**, and a later check couldn’t verify Pad Thai on Little Thai’s official menu. So I can’t confidently confirm that a restaurant serving Pad Thai meets your rating threshold.

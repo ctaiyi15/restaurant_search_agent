@@ -1,0 +1,24 @@
+Input query:
+Between Din Tai Fung at University Village and Master Bing in Seattle, which are open now and offer takeout?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Both are listed as **open now** and offer takeout:
+
+- **Din Tai Fung — University Village:** open now; takeout available.
+- **Master Bing (UW):** open now; takeout available.
+
+Hours can change, and the listing’s hours dates are inconsistent, so confirm before heading out.

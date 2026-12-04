@@ -1,0 +1,28 @@
+Input query:
+Show me Italian restaurants rated at least 4.5 near 4333 Brooklyn Ave NE, Seattle.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Here are the matches, in relevance order. Distances are straight-line from **4333 Brooklyn Ave NE**:
+
+- [ROMA RISTORANTE](https://www.romasea.com/) — **4.7★**, 1405 NE 50th St — **0.47 km**
+- [Salvatore Ristorante Italiano](http://www.salvatoreristoranteitaliano.com/) — **4.5★**, 6100 Roosevelt Way NE — **1.37 km**
+- [Due' Cucina Italian Restaurant – Roosevelt](https://duecucina.com/locations/washington/roosevelt/) — **4.7★**, 1201 NE 65th St — **1.66 km**
+- [Occhi Belli](https://www.occhibelliwinebar.com/menu) — **4.7★**, 1427 N 45th St — **1.87 km**
+- [Brunello Ristorante Italiano](http://www.brunelloroosevelt.com/) — **4.5★**, 7115 Roosevelt Way NE — **2.22 km**
+- [Olympia Pizza & Spaghetti House II](https://olympiapizzaii.com/?utm_source=google) — **4.8★**, 4501 Interlake Ave N — **1.98 km**
+
+Ratings and distances meet your thresholds. The search results don’t independently verify each restaurant’s cuisine; some names indicate Italian, but that alone isn’t confirmation.

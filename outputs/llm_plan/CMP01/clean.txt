@@ -1,0 +1,22 @@
+Input query:
+Compare Din Tai Fung at University Village and Master Bing in Seattle. Which ones meet a minimum rating of 4.5?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. generate_answer
+
+Output:
+Both meet the **4.5 minimum**:
+
+- **Din Tai Fung (University Village): 4.6/5** — 4,147 reviews.
+- **Master Bing (UW): 4.6/5** — 418 reviews.
