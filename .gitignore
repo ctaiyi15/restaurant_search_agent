@@ -7,3 +7,5 @@ __pycache__/
 /run_queries.sh
 
 *.py[cod]
+/test_evaluation.py
+/test_metrics.py
