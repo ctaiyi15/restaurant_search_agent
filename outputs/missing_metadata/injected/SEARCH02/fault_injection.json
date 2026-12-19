@@ -1,0 +1,36 @@
+{
+  "enabled": true,
+  "applied": true,
+  "events": [
+    {
+      "tool": "search_places",
+      "search_call_index": 1,
+      "arguments": {
+        "parsed": {
+          "intent": "restaurant_search",
+          "location": "near 4333 Brooklyn Ave NE, Seattle",
+          "restaurant_names": [],
+          "cuisine": "Chinese",
+          "dish": null,
+          "min_rating": null,
+          "min_review_count": 1000,
+          "price_levels": [],
+          "open_now": null,
+          "max_distance_km": 3.0,
+          "features": [],
+          "sort_by": "rating",
+          "preferences": []
+        },
+        "center": null
+      },
+      "removed_field": "userRatingCount",
+      "original_count": 4,
+      "affected_place_ids": [
+        "ChIJW5rHEdAVkFQRvRuH-5bBNyc",
+        "ChIJZ_4N_ZUVkFQRRGEFfrq4TGk",
+        "ChIJ32fXjYoUkFQRHJcKdo6yO2E",
+        "ChIJde16-GAUkFQRX3KXoNqFkes"
+      ]
+    }
+  ]
+}

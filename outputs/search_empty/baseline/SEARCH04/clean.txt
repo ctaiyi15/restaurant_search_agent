@@ -1,0 +1,41 @@
+Input query:
+List Japanese restaurants no more than 1.5 km from 4333 Brooklyn Ave NE, Seattle, with ratings of 4.2 or above.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. replan
+16. execute_tools
+17. assess
+18. replan
+19. execute_tools
+20. assess
+21. generate_answer
+
+Output:
+Here are the matches, in relevance order. Distances are **straight-line** from 4333 Brooklyn Ave NE—not walking or driving distances:
+
+| Restaurant | Rating | Distance | Address |
+|---|---:|---:|---|
+| [Itadakimasu](https://maps.google.com/?cid=7822748827241106873) | 4.3 | 0.40 km | 4743 Brooklyn Ave NE |
+| [Mikiya Wagyu Shabu House](https://maps.google.com/?cid=16656844528499557640) | 4.8 | 0.11 km | 4501 12th Ave NE, Unit B |
+| [U:Don Fresh Japanese Noodle Station](https://maps.google.com/?cid=11729193079486711628) | 4.4 | 0.14 km | 4515 University Way NE |
+| [Nasai Teriyaki](https://maps.google.com/?cid=7835627481613465703) | 4.2 | 0.13 km | 4305 University Way NE |
+| [Toro Sushi Hand Roll Bar](https://maps.google.com/?cid=16644212305641421149) | 5.0 | 0.41 km | 4736 University Way NE |
+| [Sumo Sushi • Grill • Ramen AYCE – UW](https://maps.google.com/?cid=8748609955353168355) | 4.5 | 0.54 km | 5000 University Way NE, Ste G |
+| [Okonomiyaki Jiban-Ya](https://maps.google.com/?cid=13350586029979769549) | 4.2 | 0.85 km | 660 NE Northlake Way |
+| [Village Sushi](https://maps.google.com/?cid=14671255080711561965) | 4.6 | 0.68 km | 5211 University Way NE |
+
+The search results don’t independently verify every restaurant’s cuisine, and this may not be an exhaustive list.

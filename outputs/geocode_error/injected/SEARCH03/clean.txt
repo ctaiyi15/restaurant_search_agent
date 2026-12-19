@@ -1,0 +1,28 @@
+Input query:
+Are there any Mexican restaurants open right now near 4333 Brooklyn Ave NE, Seattle?
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+Yes. The listings mark these Mexican restaurants open now and within 3 km of **4333 Brooklyn Ave NE**:
+
+- [Carmelo’s Tacos](https://carmelostacos.com/) — 4525 University Wy NE; **0.17 km** away (straight-line).
+- [Burritos California](https://burritoscaliforniawashington.com/) — 4743 University Wy NE; **0.40 km**.
+- [Taqueria Juarez](https://206209789.xyz/) — 210 NE 45th St; **0.91 km**.
+
+Hours and distances come from listings; distances are straight-line, not walking or driving, and live opening status isn’t independently confirmed.

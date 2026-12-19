@@ -1,0 +1,24 @@
+Input query:
+Which Chinese restaurants near 4333 Brooklyn Ave NE, Seattle have 1,000 or more reviews? List them by rating, highest first.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+**Taste of Xi’an UW 西安味道 (Chinese Noodles · BBQ)** — **4.6★**, **2,244 reviews**; 4523 University Wy NE, about **0.16 km straight-line** from your address.
+
+It’s the only restaurant in the returned results meeting the 1,000-review threshold. The search may not have found every qualifying restaurant within 3 km.

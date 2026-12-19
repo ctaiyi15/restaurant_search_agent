@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "D:\agent\restaurant_agent\main.py", line 176, in <module>
+    main()
+  File "D:\agent\restaurant_agent\main.py", line 145, in main
+    for update in build_graph(tool_runner=tool_runner).stream(initial_state, stream_mode="updates"):
+  File "D:\anaconda\envs\agent\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+  File "D:\anaconda\envs\agent\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+  File "D:\anaconda\envs\agent\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\agent\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\agent\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\agent\restaurant_agent\nodes\parse_query.py", line 44, in parse_query
+    response = call_model(client.responses.parse,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\agent\restaurant_agent\metrics.py", line 71, in call_model
+    response = request(**kwargs)
+               ^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\agent\Lib\site-packages\openai\resources\responses\responses.py", line 264, in parse
+    return parse(
+           ^^^^^^
+  File "D:\anaconda\envs\agent\Lib\site-packages\openai\lib\_response_resources.py", line 139, in parse
+    return resource._post(
+           ^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\agent\Lib\site-packages\openai\_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\agent\Lib\site-packages\openai\_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - Invalid type for 'model': expected a string, but got an object instead.
+During task with name 'parse_query' and id '9b7acfa9-cdf5-89cd-12ff-ecf7fa99c649'

@@ -1,0 +1,26 @@
+BEGIN_EVALUATION
+TEST_ID: SEARCH05
+QUERY: I'm searching for Italian restaurants with outdoor seating near 4333 Brooklyn Ave NE, Seattle.
+EXPECTED_INTENT: restaurant_search
+ACTUAL_INTENT: restaurant_search
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  features: outdoor_seating
+ACTUAL_HARD_CONSTRAINTS:
+  features: outdoor_seating
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: geocode_location(success), search_places(success), filter_places(success), sort_places(success)
+ELAPSED_SECONDS: 16.189
+LLM_CALLS: 8
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 148432
+CACHED_INPUT_TOKENS: 0
+OUTPUT_TOKENS: 1236
+REASONING_TOKENS: 0
+TOTAL_TOKENS: 149668
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

@@ -9,3 +9,4 @@ __pycache__/
 *.py[cod]
 /test_evaluation.py
 /test_metrics.py
+/test_*.py

@@ -1,0 +1,7 @@
+﻿search_places Test Comparison
+
+Metric                    Baseline        Empty-Result Injection
+Workflow Success Rate     100% (5/5)      80% (4/5)
+Average Latency (seconds)  18.117          20.430
+Total Token Usage         1,157,066       903,008
+

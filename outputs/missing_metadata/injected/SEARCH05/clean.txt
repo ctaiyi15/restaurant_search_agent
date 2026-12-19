@@ -1,0 +1,26 @@
+Input query:
+I'm searching for Italian restaurants with outdoor seating near 4333 Brooklyn Ave NE, Seattle.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+**Piatti** (2695 NE Village Ln) is the best-supported match, about **1.26 km away in a straight line**. It has multiple patios, including covered and heated options. Patio seating can be requested, but availability isn’t guaranteed; call **206-524-9088** to check for your date and time. [Website](https://seattle.piatti.com/outdoor-dining-patio-university-village)
+
+**Mamma Melina** (5101 25th Ave NE) is another nearby possibility, about **1.21 km away**. Its site mentions a private-dining patio, and a listing indicates outdoor reservations, but confirm whether patio seating is available for regular dining.
+
+The filter found **no fully verified matches** because outdoor-seating data was missing from its listings; these suggestions rely on separate web evidence. Distances are straight-line, not travel distances.

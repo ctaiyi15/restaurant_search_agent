@@ -1,0 +1,43 @@
+{
+  "enabled": true,
+  "applied": true,
+  "events": [
+    {
+      "tool": "search_places",
+      "search_call_index": 1,
+      "arguments": {
+        "parsed": {
+          "intent": "restaurant_search",
+          "location": "4333 Brooklyn Ave NE, Seattle",
+          "restaurant_names": [],
+          "cuisine": "Italian",
+          "dish": null,
+          "min_rating": null,
+          "min_review_count": null,
+          "price_levels": [],
+          "open_now": null,
+          "max_distance_km": 3.0,
+          "features": [
+            "outdoor_seating"
+          ],
+          "sort_by": "relevance",
+          "preferences": []
+        },
+        "center": null
+      },
+      "removed_field": "outdoorSeating",
+      "original_count": 10,
+      "affected_place_ids": [
+        "ChIJ_VxjXmAUkFQRrWTepnXcx34",
+        "ChIJNyxwhGUUkFQR4OgOQf_37lw",
+        "ChIJIcYWwFMVkFQRKhUOloTixAw",
+        "ChIJEZFaeAAVkFQRznGqmimDvs8",
+        "ChIJbTgaJ4sUkFQR3YQB-r27o2k",
+        "ChIJy7wT-IUUkFQR_p6A7eS0SZU",
+        "ChIJoxc87HgUkFQR0XIL3iu1798",
+        "ChIJ25btRXIUkFQRUK_KcoSRWoo",
+        "ChIJgXWjmUwVkFQR3XUWCH0rUTk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+Input query:
+Which Chinese restaurants near 4333 Brooklyn Ave NE, Seattle have 1,000 or more reviews? List them by rating, highest first.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+None of the four nearby Chinese restaurants surfaced meets your requirement of **1,000 or more reviews**:
+
+- Mei Mei Cafe — 4.6 stars, 352 reviews
+- Lee’s Kitchen Noodle & Rice U Dub — 4.5 stars, 409 reviews
+- Chuan House — 4.4 stars, 254 reviews
+- Red Pepper — 4.4 stars, 810 reviews
+
+All are within 3 km straight-line of the address. The search didn’t establish whether other nearby restaurants might qualify.

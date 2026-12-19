@@ -1,0 +1,42 @@
+{
+  "enabled": true,
+  "applied": true,
+  "events": [
+    {
+      "tool": "search_places",
+      "search_call_index": 1,
+      "arguments": {
+        "parsed": {
+          "intent": "restaurant_search",
+          "location": "4333 Brooklyn Ave NE, Seattle",
+          "restaurant_names": [],
+          "cuisine": "Mexican",
+          "dish": null,
+          "min_rating": null,
+          "min_review_count": null,
+          "price_levels": [],
+          "open_now": true,
+          "max_distance_km": 3.0,
+          "features": [],
+          "sort_by": "relevance",
+          "preferences": []
+        },
+        "center": null
+      },
+      "removed_field": "currentOpeningHours.openNow",
+      "original_count": 10,
+      "affected_place_ids": [
+        "ChIJX6aBauQVkFQRX_GffpcYd5s",
+        "ChIJMXlKYAAVkFQRlUXQzd_C8eU",
+        "ChIJuT68uoAUkFQRupaZ7vHpWFw",
+        "ChIJ1QSaQgAVkFQRnhtYGSqDsaM",
+        "ChIJ-y1vbAAVkFQRe7Z5fA1Jnd4",
+        "ChIJJfveWwAVkFQRoZv7I5qNeD4",
+        "ChIJrVRGJr4VkFQRtrZh4oUZzu4",
+        "ChIJc--822EUkFQRnF-20QbYgiY",
+        "ChIJfz8bPkMVkFQR-meHAUdMO70",
+        "ChIJj8RRRiYVkFQRGyqP-7AWi6s"
+      ]
+    }
+  ]
+}

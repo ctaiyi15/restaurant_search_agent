@@ -4,7 +4,8 @@ from schemas import AgentState, ToolCallResult
 from tools.function_tools import execute_tool
 
 
-def execute_tools(state: AgentState) -> AgentState:
+def execute_tools(state: AgentState, *, tool_runner=None) -> AgentState:
+    runner = execute_tool if tool_runner is None else tool_runner
     calls = state["pending_tool_calls"]
     history = list(state.get("tool_history", []))
     inputs = list(state["model_input"])
@@ -20,8 +21,7 @@ def execute_tools(state: AgentState) -> AgentState:
             arguments = {}
             result = {"error": "Tool arguments must be a valid JSON object."}
         else:
-            # Each call uses the data available before this batch.
-            result = execute_tool(call["name"], arguments, state=state)
+            result = runner(call["name"], arguments, state=state)
 
         failed = isinstance(result, dict) and "error" in result
         if not failed:
@@ -36,7 +36,6 @@ def execute_tools(state: AgentState) -> AgentState:
             elif call["name"] == "sort_places":
                 updates["sort_result"] = result
 
-        # web_search returns text; other tools return JSON data.
         output = result if isinstance(result, str) else json.dumps(result, ensure_ascii=False)
         history.append(ToolCallResult(
             call_id=call["call_id"],

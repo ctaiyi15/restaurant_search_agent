@@ -1,0 +1,38 @@
+Input query:
+List Japanese restaurants no more than 1.5 km from 4333 Brooklyn Ave NE, Seattle, with ratings of 4.2 or above.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. replan
+16. execute_tools
+17. assess
+18. generate_answer
+
+Output:
+Here are the supported matches, ordered by straight-line distance from **4333 Brooklyn Ave NE, Seattle**:
+
+| Restaurant | Address | Rating | Distance |
+|---|---|---:|---:|
+| U:Don Fresh Japanese Noodle Station | 4515 University Way NE | 4.4 | 0.14 km |
+| Slurp Station Aburasoba – UW | 4701 Brooklyn Ave NE | 4.5 | 0.28 km |
+| Toro Sushi Hand Roll Bar | 4736 University Way NE | 5.0 | 0.41 km |
+| Sumo Sushi • Grill • Ramen AYCE – UW | 5000 University Way NE, Ste G | 4.5 | 0.54 km |
+| Ku Sushi & Izakaya | 5210 University Way NE | 4.2 | 0.68 km |
+| Village Sushi | 5211 University Way NE | 4.6 | 0.68 km |
+| Okonomiyaki Jiban-Ya | 660 NE Northlake Way | 4.2 | 0.85 km |
+| Hokkaido Ramen Santouka University Village | 2626 NE University Village St | 4.4 | 1.19 km |
+
+**Itadakimasu** also has a reported 4.3 rating, but its distance wasn’t provided in the filter results, so I can’t confirm it meets the 1.5 km limit. **Yu Sushi & Katsu** is below your rating cutoff (4.0). Distances are straight-line, not walking or driving distances. The search may not be exhaustive; the final filtering and sorting results could not be verified.

@@ -1,0 +1,42 @@
+{
+  "enabled": true,
+  "applied": true,
+  "events": [
+    {
+      "tool": "search_places",
+      "search_call_index": 1,
+      "arguments": {
+        "parsed": {
+          "intent": "restaurant_search",
+          "location": "4333 Brooklyn Ave NE, Seattle",
+          "restaurant_names": [],
+          "cuisine": "Japanese",
+          "dish": null,
+          "min_rating": 4.2,
+          "min_review_count": null,
+          "price_levels": [],
+          "open_now": null,
+          "max_distance_km": 1.5,
+          "features": [],
+          "sort_by": "relevance",
+          "preferences": []
+        },
+        "center": null
+      },
+      "original_count": 10,
+      "discarded_place_ids": [
+        "ChIJx-1qzGEUkFQRuU3Plpz8j2w",
+        "ChIJ_4RkXQAVkFQRCAUg0Nj_KOc",
+        "ChIJqZqvp4oVkFQRC6eD3-HK3QA",
+        "ChIJu8FM74oUkFQRTIfGPPZ2xqI",
+        "ChIJ73jUNosUkFQRZ_jb-a29vWw",
+        "ChIJSya9dNwVkFQRXTnxO-ge_OY",
+        "ChIJlev8dPoVkFQR44lF-2ZOaXk",
+        "ChIJ4V1Oi7AVkFQRUb7fVPRa-aI",
+        "ChIJdXLVFwAVkFQRzZo8hELPRrk",
+        "ChIJkb__fWEUkFQR7SL1psPEmss"
+      ],
+      "replacement": []
+    }
+  ]
+}

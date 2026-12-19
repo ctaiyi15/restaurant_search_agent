@@ -1,0 +1,30 @@
+Input query:
+Which Chinese restaurants near 4333 Brooklyn Ave NE, Seattle have 1,000 or more reviews? List them by rating, highest first.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. replan
+16. execute_tools
+17. assess
+18. generate_answer
+
+Output:
+Two Chinese restaurants within 3 km meet the 1,000-review threshold. They’re tied at **4.6**:
+
+- **Din Tai Fung** — 4,152 reviews; 2621 NE 46th St (about 1.12 km away).
+- **Taste of Xi’an UW** — 2,244 reviews; 4523 University Way NE (about 0.16 km away).
+
+Distances are straight-line. Another nearby restaurant, Xi’an Noodles, was mentioned in web results, but its current rating and review count weren’t verified, so I can’t confirm whether it qualifies.

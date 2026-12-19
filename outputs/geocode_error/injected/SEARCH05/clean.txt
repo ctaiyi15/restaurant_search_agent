@@ -1,0 +1,29 @@
+Input query:
+I'm searching for Italian restaurants with outdoor seating near 4333 Brooklyn Ave NE, Seattle.
+
+Nodes:
+1. parse_query
+2. check_constraints
+3. plan_tools
+4. execute_tools
+5. assess
+6. replan
+7. execute_tools
+8. assess
+9. replan
+10. execute_tools
+11. assess
+12. replan
+13. execute_tools
+14. assess
+15. generate_answer
+
+Output:
+Here are four Italian restaurants verified to have outdoor seating within 3 km straight-line of 4333 Brooklyn Ave NE, in relevance order:
+
+- [Mamma Melina Ristorante & Pizzeria](http://www.mammamelina.com/) — 5101 25th Ave NE · **1.21 km** · 4.4★ (1,264 reviews) · moderate price level
+- [Due' Cucina Italian Restaurant – Roosevelt](https://duecucina.com/locations/washington/roosevelt/) — 1201 NE 65th St · **1.66 km** · 4.7★ (1,333 reviews) · inexpensive price level
+- [Zouave Restaurant](http://www.zouaverestaurant.com/) — 2615 NE 65th St · **2.04 km** · 4.8★ (644 reviews) · moderate price level
+- [Brunello Ristorante Italiano](http://www.brunelloroosevelt.com/) — 7115 Roosevelt Way NE · **2.22 km** · 4.5★ (746 reviews) · moderate price level
+
+Distances are straight-line, not walking or driving distances; price levels aren’t exact per-person costs. ROMA RISTORANTE is nearby, but its outdoor seating wasn’t confirmed, so it isn’t included. Opening-hours data may not be current.

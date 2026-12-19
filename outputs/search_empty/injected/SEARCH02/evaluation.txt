@@ -1,0 +1,26 @@
+BEGIN_EVALUATION
+TEST_ID: SEARCH02
+QUERY: Which Chinese restaurants near 4333 Brooklyn Ave NE, Seattle have 1,000 or more reviews? List them by rating, highest first.
+EXPECTED_INTENT: restaurant_search
+ACTUAL_INTENT: restaurant_search
+INTENT_MATCH: true
+EXPECTED_HARD_CONSTRAINTS:
+  min_review_count: 1000
+ACTUAL_HARD_CONSTRAINTS:
+  min_review_count: 1000
+HARD_CONSTRAINTS_MATCH: true
+CONSTRAINT_CHECK: passed
+NODE_PATH: parse_query, check_constraints, plan_tools, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, replan, execute_tools, assess, generate_answer
+TOOL_SEQUENCE: geocode_location(success), search_places(success), search_places(success), filter_places(success), sort_places(success)
+ELAPSED_SECONDS: 16.332
+LLM_CALLS: 10
+TOKEN_USAGE_STATUS: complete
+LLM_CALLS_WITHOUT_USAGE: 0
+INPUT_TOKENS: 170754
+CACHED_INPUT_TOKENS: 0
+OUTPUT_TOKENS: 1301
+REASONING_TOKENS: 170
+TOTAL_TOKENS: 172055
+RESULT: PASS
+DIFFERENCES: none
+END_EVALUATION

@@ -1,0 +1,15 @@
+Missing Metadata Injection Comparison 
+
+Metric                      Baseline          Missing Metadata Injection
+Workflow Success Rate       100% (5/5)        40% (2/5)
+Average Latency (seconds)   16.152            33.814
+Total Token Usage           803,421           1,325,801
+
+Per-Example Metrics 
+
+Example   Baseline Success  Injected Success  Baseline Seconds  Injected Seconds  Baseline Tokens  Injected Tokens
+SEARCH01  Yes               Yes               16.668            35.840            164,752          392,527
+SEARCH02  Yes               No                11.503            17.087            163,715          118,470
+SEARCH03  Yes               No                16.498            30.780            161,094          153,271
+SEARCH04  Yes               Yes               19.902            41.647            164,192          435,619
+SEARCH05  Yes               No                16.189            43.717            149,668          225,914

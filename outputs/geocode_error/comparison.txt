@@ -1,0 +1,7 @@
+Geocode Error Injection Comparison 
+
+Metric                      Baseline          Geocode Error Injection
+Workflow Success Rate       100% (5/5)        100% (5/5)
+Average Latency (seconds)   19.649            17.581
+Total Token Usage           941,670           1,033,332
+

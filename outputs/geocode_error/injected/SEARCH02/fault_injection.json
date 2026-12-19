@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "applied": true,
+  "events": [
+    {
+      "tool": "geocode_location",
+      "geocode_call_index": 1,
+      "arguments": {
+        "location": "4333 Brooklyn Ave NE, Seattle"
+      },
+      "replacement": {
+        "error": "geocode_location failed: Timeout."
+      }
+    }
+  ]
+}
